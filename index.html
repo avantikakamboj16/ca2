@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Attendance Management</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header with College Name -->
+  <header class="college-header">
+    <h1>Greenwood College of Engineering</h1>
+    <p>Student Attendance Management System</p>
+  </header>
+
+  <main class="container">
+    <!-- Attendance Summary Cards -->
+    <section class="summary-section">
+      <div class="card total-card">
+        <h3>Total Students</h3>
+        <p id="totalCount">0</p>
+      </div>
+      <div class="card present-card">
+        <h3>Present</h3>
+        <p id="presentCount">0</p>
+      </div>
+      <div class="card absent-card">
+        <h3>Absent</h3>
+        <p id="absentCount">0</p>
+      </div>
+    </section>
+
+    <!-- Add Student Input Section -->
+    <section class="input-section">
+      <input
+        type="text"
+        id="studentNameInput"
+        placeholder="Enter student full name..."
+        autocomplete="off"
+      />
+      <button id="addStudentBtn">Add Student</button>
+    </section>
+    <p id="errorMsg" class="error-msg"></p>
+
+    <!-- Student Roster List -->
+    <section class="list-section">
+      <h2>Student Roster</h2>
+      <ul id="studentList" class="student-list"></ul>
+      <p id="emptyMessage" class="empty-msg">No students added yet. Enter a name above to begin.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
